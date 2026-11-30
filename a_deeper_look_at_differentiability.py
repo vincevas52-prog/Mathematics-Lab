@@ -1,4 +1,6 @@
 import streamlit as st
+from styles import apply_expander_style
+apply_expander_style()
 
 # ==========================================
 # A DEEPER LOOK AT DIFFERENTIABILITY
@@ -435,32 +437,6 @@ the coefficient $m$ is uniquely determined and
 st.latex(r"""
 \boxed{m=f'(x_0).}
 """)
-
-
-# ==========================================
-# PURPLE EXPANDER STYLING
-# ==========================================
-
-st.markdown("""
-<style>
-div[data-testid="stExpander"] > details > summary {
-    background-color: #382A56;
-    color: #FFFFFF;
-    border-radius: 8px;
-    padding: 12px 16px;
-    transition: background-color 0.2s ease;
-}
-
-div[data-testid="stExpander"] > details > summary:hover {
-    background-color: #4B396E;
-}
-
-div[data-testid="stExpander"] > details > summary * {
-    color: #FFFFFF;
-}
-</style>
-""", unsafe_allow_html=True)
-
 
 # ==========================================
 # PROOF
