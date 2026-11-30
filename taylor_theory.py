@@ -1,4 +1,3 @@
-
 import streamlit as st
 
 # ==========================================
@@ -16,18 +15,25 @@ st.markdown(
     """
     <style>
     div[data-testid="stExpander"] > details > summary {
-        background-color: #382A56;
+        background-color: #391521;
         color: #FFFFFF;
         border-radius: 8px;
         padding: 12px 16px;
     }
 
     div[data-testid="stExpander"] > details > summary:hover {
-        background-color: #4B396E;
+        background-color: #652238;
     }
 
     div[data-testid="stExpander"] > details > summary * {
         color: #FFFFFF;
+    }
+
+    /* Lenyitott bizonyítás háttere */
+    div[data-testid="stExpander"] [data-testid="stExpanderDetails"] {
+        background-color: #282126;
+        padding: 20px;
+        border-radius: 0 0 8px 8px;
     }
     </style>
     """,

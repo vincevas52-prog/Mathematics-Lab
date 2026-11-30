@@ -1,26 +1,6 @@
 import streamlit as st
-
-st.markdown(
-    """
-    <style>
-    div[data-testid="stExpander"] > details > summary {
-        background-color: #382A56;
-        color: #FFFFFF;
-        border-radius: 8px;
-        padding: 12px 16px;
-    }
-
-    div[data-testid="stExpander"] > details > summary:hover {
-        background-color: #4B396E;
-    }
-
-    div[data-testid="stExpander"] > details > summary * {
-        color: #FFFFFF;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
+from styles import apply_expander_style
+apply_expander_style()
 
 # ==========================================
 # GRADIENT DESCENT - MATHEMATICAL THEORY

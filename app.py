@@ -18,10 +18,11 @@ st.markdown("""
 
 .mathlab-hero {
     background: linear-gradient(
-        120deg,
-        #21172F 0%,
-        #302044 55%,
-        #17151F 100%
+        125deg,
+        #391521 25%,
+        #68283F 50%,
+        #1B1218 95%
+
     );
     border: 1px solid #55406E;
     border-radius: 18px;
@@ -48,7 +49,7 @@ st.markdown("""
 .mathlab-motto {
     font-size: 23px;
     font-weight: 500;
-    color: #DDC8FF;
+    color: #DDC8FF;a
     margin-bottom: 16px;
 }
 
@@ -71,13 +72,14 @@ st.markdown("""
 /* Learning path */
 
 .mathlab-learning-path {
-    background: #211A2D;
-    border-left: 3px solid #8965B6;
+    background: #391521;
+    border-left: 3px solid #913452;
     border-radius: 8px;
     padding: 20px 24px;
-    color: #E8E2EF;
+    color: #F1E0E6;
     line-height: 2;
 }
+
 
 /* Mobile */
 

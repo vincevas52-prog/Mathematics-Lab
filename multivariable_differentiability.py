@@ -1,6 +1,8 @@
 import streamlit as st
 import numpy as np
 import plotly.graph_objects as go
+from styles import apply_expander_style
+apply_expander_style()
 
 # =========================================================
 # DIFFERENTIABILITY IN SEVERAL VARIABLES
@@ -19,32 +21,7 @@ The central question is: **what should a local linear approximation
 look like when the input is a vector?**
 """)
 
-# ==========================================
-# PURPLE EXPANDER STYLE
-# ==========================================
-
-st.markdown("""
-<style>
-div[data-testid="stExpander"] > details > summary {
-    background-color: #382A56;
-    color: #FFFFFF;
-    border-radius: 8px;
-    padding: 12px 16px;
-    transition: background-color 0.2s ease;
-}
-
-div[data-testid="stExpander"] > details > summary:hover {
-    background-color: #4B396E;
-}
-
-div[data-testid="stExpander"] > details > summary * {
-    color: #FFFFFF;
-}
-</style>
-""", unsafe_allow_html=True)
-
 st.divider()
-
 
 # ==========================================
 # 1. WHY PARTIAL DERIVATIVES ARE NOT ENOUGH
